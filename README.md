@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Salut, moi c'est Zouhair
+# 👋 Bonjour / Bonsoir, c'est Zouhair
 
 ### Développement logiciel · Python · Java / Spring Boot · Data
 
