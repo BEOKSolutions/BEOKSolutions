@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**BEOKSolutions/BEOKSolutions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Salut, moi c'est Zouhair
 
-Here are some ideas to get you started:
+### Développement logiciel · Python · Java / Spring Boot · Data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Je construis des projets autour du développement logiciel, des algorithmes et de l'analyse de données.
+
+[![GitHub](https://img.shields.io/badge/GitHub-BEOKSolutions-181717?style=for-the-badge&logo=github)](https://github.com/BEOKSolutions)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+
+</div>
+
+---
+
+## 🚀 Projets à découvrir
+
+| Projet | À propos |
+| --- | --- |
+| [Notes](https://github.com/BEOKSolutions/Notes) | API de prise de notes avec Spring Boot |
+| [Enquête sur les films Netflix](https://github.com/BEOKSolutions/Enquete_Sur_Films_Netflix) | Projet d'analyse de données réalisé avec DataCamp |
+| [NeetCode submissions](https://github.com/BEOKSolutions/neetcode-submissions) | Exercices d'algorithmique en Python |
+| [Python Training](https://github.com/BEOKSolutions/Python-Training) | Exercices et apprentissage de Python |
+
+## 📊 Statistiques GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=BEOKSolutions&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Statistiques GitHub de BEOKSolutions" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BEOKSolutions&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés par BEOKSolutions" />
+
+</div>
+
+---
+
+<div align="center">
+
+💬 **Intéressé par le développement, les algorithmes et la data.**
+
+</div>
