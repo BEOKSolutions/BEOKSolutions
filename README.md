@@ -28,8 +28,12 @@ Je construis des projets autour du développement logiciel, des algorithmes et d
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=BEOKSolutions&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Statistiques GitHub de BEOKSolutions" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BEOKSolutions&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés par BEOKSolutions" />
+<a href="https://github.com/BEOKSolutions?tab=repositories">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BEOKSolutions&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true&amp;cache_seconds=1800" alt="Statistiques GitHub de BEOKSolutions" />
+</a>
+<a href="https://github.com/BEOKSolutions?tab=repositories">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BEOKSolutions&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;cache_seconds=1800" alt="Langages les plus utilisés par BEOKSolutions" />
+</a>
 
 </div>
 
