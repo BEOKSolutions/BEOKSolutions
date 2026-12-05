@@ -24,23 +24,9 @@ Je construis des projets autour du développement logiciel, des algorithmes et d
 | [NeetCode submissions](https://github.com/BEOKSolutions/neetcode-submissions) | Exercices d'algorithmique en Python |
 | [Python Training](https://github.com/BEOKSolutions/Python-Training) | Exercices et apprentissage de Python |
 
-## 📊 Statistiques GitHub
 
 <div align="center">
 
-<a href="https://github.com/BEOKSolutions?tab=repositories">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BEOKSolutions&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true&amp;cache_seconds=1800" alt="Statistiques GitHub de BEOKSolutions" />
-</a>
-<a href="https://github.com/BEOKSolutions?tab=repositories">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BEOKSolutions&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;cache_seconds=1800" alt="Langages les plus utilisés par BEOKSolutions" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-💬 **Intéressé par le développement, les algorithmes et la data.**
+💬 **Intéressé par le développement, les algorithmes et la data et AI**
 
 </div>
